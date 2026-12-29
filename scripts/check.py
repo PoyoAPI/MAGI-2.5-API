@@ -1,4 +1,4 @@
-"""Validate the six bundled examples offline. No task is submitted."""
+"""Validate the bundled examples offline. No task is submitted."""
 
 import json
 import os
@@ -11,8 +11,7 @@ LIMITS = {"image_urls": 2, "reference_image_urls": 10,
           "reference_video_urls": 5, "reference_audio_urls": 5}
 FIELDS = set(LIMITS) | {"prompt", "duration", "resolution", "seed", "generate_audio",
                         "aspect_ratio", "video_url", "extension_mode"}
-MODES = {"text-to-video", "first-last-frame", "reference-to-video", "edit",
-         "extend-forward", "extend-backward"}
+MODES = {"text-to-video", "first-last-frame", "reference-to-video", "edit", "extend-forward"}
 
 
 def require(condition, message):
@@ -52,8 +51,8 @@ def check_payload(path):
     if source:
         urls.append(data["video_url"])
         if "extension_mode" in data:
-            require(data["extension_mode"] in ("forward", "backward"), "Invalid direction")
-            mode = "extend-" + data["extension_mode"]
+            require(data["extension_mode"] == "forward", "Expected extension_mode to be forward")
+            mode = "extend-forward"
         else:
             require("duration" not in data, "Omit duration for edits")
             mode = "edit"
@@ -72,7 +71,7 @@ def check_payload(path):
 def main():
     os.chdir(ROOT)
     paths = sorted(Path("payloads").glob("*.json"))
-    require({p.stem for p in paths} == MODES, "Expected six example files")
+    require({p.stem for p in paths} == MODES, f"Expected one example for each of {sorted(MODES)}")
     for path in paths:
         print(f"Checking {path}", flush=True)
         check_payload(path)

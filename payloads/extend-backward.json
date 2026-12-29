@@ -1,9 +1,0 @@
-{
-  "model": "magi-2.5",
-  "input": {
-    "prompt": "Show the four seconds leading up to the opening frame. Start wide above the basalt gorge, then drop to river level as the kayaker in the red helmet paddles into view. Match the source camera angle and boat speed by the cut. Let the sound of the rapids build as the camera approaches.",
-    "extension_mode": "backward",
-    "video_url": "https://storage.poyo.ai/models/magi-2-5/examples/kayak-s-10011b3dd320.mp4?utm_source=github&utm_medium=social&utm_campaign=magi-2-5-launch",
-    "duration": 4
-  }
-}
