@@ -1,0 +1,14 @@
+{
+  "model": "magi-2.5",
+  "input": {
+    "prompt": "Begin on the exact opening frame. Track the red helmet as the kayaker drives the paddle into the current. A sunlit fan of spray sweeps across the lens, clears abruptly and reveals the kayak surging through the foam. Keep the horizon steady as the camera swings into the exact position of the closing frame.",
+    "duration": 4,
+    "image_urls": [
+      "https://storage.poyo.ai/models/magi-2-5/examples/kayak-a-65413f4e06f4.jpg?utm_source=github&utm_medium=social&utm_campaign=magi-2-5-launch",
+      "https://storage.poyo.ai/models/magi-2-5/examples/kayak-b-b8dc8168b1e3.jpg?utm_source=github&utm_medium=social&utm_campaign=magi-2-5-launch"
+    ],
+    "aspect_ratio": "auto",
+    "generate_audio": false,
+    "seed": 0
+  }
+}

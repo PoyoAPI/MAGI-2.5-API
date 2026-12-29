@@ -1,0 +1,7 @@
+{
+  "name": "poyo-magi-2-5-examples",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": { "start": "node index.mjs" }
+}

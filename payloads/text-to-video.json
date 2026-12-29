@@ -1,0 +1,11 @@
+{
+  "model": "magi-2.5",
+  "input": {
+    "prompt": "At sunrise, follow an adult kayaker in a red helmet and a teal kayak racing toward a waterfall in a basalt gorge. For the opening six seconds, skim beside the black paddle as it cuts into amber reflections. Sweep up over the bow as the kayak pivots between two rocks. The river suddenly vanishes over the lip. Dive alongside the boat through a sheet of backlit spray. The bow punches through the foam and the kayaker braces hard, rolls upright and looks straight at the camera. Hold a clear close-up as the kayaker grins and shouts, \"Made it!\" Pull back to reveal a rainbow in the spray and the next rapid ahead. Keep the helmet, boat and paddle consistent throughout. Layer the roar of the falls, sharp paddle strikes and droplets ticking on the helmet.",
+    "duration": 30,
+    "resolution": "1080p",
+    "aspect_ratio": "16:9",
+    "generate_audio": true,
+    "seed": 4294967295
+  }
+}

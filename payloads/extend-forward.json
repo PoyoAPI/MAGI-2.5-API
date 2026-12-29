@@ -1,0 +1,9 @@
+{
+  "model": "magi-2.5",
+  "input": {
+    "prompt": "Continue from the last frame as the kayak catches a standing wave. The paddler leans into a sharp turn and shouts, \"Left!\" Track the bow around a basalt outcrop, then swing wide as a curtain of spray lights up in the sunrise. A paddle blade slaps the water, the wave breaks and droplets patter against the hull.",
+    "extension_mode": "forward",
+    "video_url": "https://storage.poyo.ai/models/magi-2-5/examples/kayak-s-10011b3dd320.mp4?utm_source=github&utm_medium=social&utm_campaign=magi-2-5-launch",
+    "duration": 4
+  }
+}

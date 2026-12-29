@@ -1,0 +1,17 @@
+{
+  "model": "magi-2.5",
+  "input": {
+    "prompt": "Use the adult paddler’s face and red helmet from the portrait. Match the low tracking movement of the reference video as the teal kayak bursts through a curtain of water in a narrow ice-blue canyon. Follow the paddle up into a tight vertical close-up. A shaft of sunlight catches the paddler’s eyes. Match the voice and timing of the audio reference as the paddler calls, \"Made it!\" Let the water roar behind the voice, with a paddle knock and a rush of spray.",
+    "duration": 4,
+    "reference_image_urls": [
+      "https://storage.poyo.ai/models/magi-2-5/examples/kayak-c-b022059bd542.jpg?utm_source=github&utm_medium=social&utm_campaign=magi-2-5-launch"
+    ],
+    "reference_video_urls": [
+      "https://storage.poyo.ai/models/magi-2-5/examples/kayak-v-fb7c2c1c6d20.mp4?utm_source=github&utm_medium=social&utm_campaign=magi-2-5-launch"
+    ],
+    "reference_audio_urls": [
+      "https://storage.poyo.ai/models/magi-2-5/examples/kayak-d-4a3ce988a79b.mp3?utm_source=github&utm_medium=social&utm_campaign=magi-2-5-launch"
+    ],
+    "aspect_ratio": "9:16"
+  }
+}
