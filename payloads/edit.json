@@ -2,6 +2,6 @@
   "model": "magi-2.5",
   "input": {
     "prompt": "Change the red helmet to bright sunflower yellow in every frame, including its reflection in the water. Keep the paddler’s face, the kayak, the paddle stroke and the original camera path intact. Preserve the sunrise highlights and the splash across the lens. Keep the shout \"Made it!\" in sync with the paddler’s mouth, with rushing water and the tap of the paddle on the hull.",
-    "video_url": "https://storage.poyo.ai/models/magi-2-5/examples/kayak-s-10011b3dd320.mp4?utm_source=github&utm_medium=social&utm_campaign=magi-2-5-launch"
+    "video_url": "https://storage.poyo.ai/models/magi-2-5/examples/kayak-s-10011b3dd320.mp4"
   }
 }
